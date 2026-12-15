@@ -2,6 +2,10 @@
 
 **Persian e-commerce platform with built-in inventory accounting and order-level profit reports** · [English overview](#axaro-in-english)
 
+**[مشاهدهٔ فروشگاه | Visit axaro.ir](https://www.axaro.ir/)** · [تصاویر دسکتاپ و موبایل | Screenshots](#screenshots)
+
+[![ویترین آکسارو و دسته‌بندی کالاها در دسکتاپ | Axaro storefront and product categories on desktop](screenshots/desktop-home.webp)](https://www.axaro.ir/)
+
 <div dir="rtl">
 
 **فروش امروز چقدر بود؟ از هر سفارش چقدر سود ماند؟ کدام کالا را باید دوباره بخریم؟**
@@ -57,6 +61,27 @@
 
 **کسی که کابل می‌خرد دنبال طول و نوع سوکت است. کسی که فلش مموری می‌خرد ظرفیت و نوع رابط را می‌خواهد.** در آکسارو فیلترها با دستهٔ انتخابی تغییر می‌کنند. خریدار می‌تواند برند، محدودهٔ قیمت و موجودی را هم مشخص کند و در صفحهٔ محصول، مدل، مشخصات فنی، گالری و کالاهای مرتبط را کنار هم ببیند.
 
+</div>
+
+### Screenshots
+
+<p dir="rtl">تصاویر واقعی فروشگاه روی دسکتاپ و موبایل. برای مشاهدهٔ هر تصویر در اندازهٔ اصلی، روی آن بزنید. قیمت و تعداد موجودی در تصاویر پوشانده شده‌اند.</p>
+
+<p align="center">
+  <a href="screenshots/desktop-catalog.webp"><img width="49%" src="screenshots/desktop-catalog.webp" alt="فهرست فلش‌مموری‌ها و فیلتر برند | Desktop catalog and brand filters"></a>
+  <a href="screenshots/desktop-product.webp"><img width="49%" src="screenshots/desktop-product.webp" alt="صفحهٔ محصول و مشخصات فنی | Desktop product details and specifications"></a>
+</p>
+
+<p align="center">
+  <a href="screenshots/mobile-home.webp"><img width="32%" src="screenshots/mobile-home.webp" alt="ویترین موبایل | Mobile storefront"></a>
+  <a href="screenshots/mobile-catalog.webp"><img width="32%" src="screenshots/mobile-catalog.webp" alt="جستجو و فیلتر در موبایل | Mobile product search and filters"></a>
+  <a href="screenshots/mobile-product.webp"><img width="32%" src="screenshots/mobile-product.webp" alt="انتخاب تعداد و افزودن به سبد در موبایل | Mobile product page and quantity selector"></a>
+</p>
+
+Desktop and mobile views of the [live store](https://www.axaro.ir/). Select an image to enlarge it. Prices and stock counts are masked.
+
+<div dir="rtl">
+
 ### از یک پیشنهاد محلی تا تحویل سفارش
 
 - **کمپین فروش برای یک شهر** می‌تواند در آخر هفته، ارسال سفارش‌های بالاتر از مبلغ مشخصی را خودکار رایگان کند. مدیر برای کد تخفیف یا کمپین خودکار، بازهٔ اجرا، شهر و استان، حداقل خرید، سقف تخفیف و تعداد دفعات استفاده را تعیین می‌کند.
@@ -110,4 +135,4 @@ Separate roles give sales staff, warehouse staff and administrators access to th
 
 CSV and XML feeds are available for marketplace listings. Direct marketplace synchronization, live payments, SMS delivery and real-time carrier quotes depend on the relevant provider setup.
 
-This public showcase uses fictional examples. Application source and store records are private.
+The [screenshots](#screenshots) show the public storefront. The accounting example and image-matching illustration use fictional data. Application source and store records are private.
