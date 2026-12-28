@@ -1,16 +1,32 @@
-# Axaro | آکسارو، فروشگاه اینترنتی و نرم‌افزار حسابداری فروش و انبار
+# Axaro v2 | آکسارو ۲، فروشگاه اینترنتی و مدیریت سفارش
 
-**Persian e-commerce platform with built-in inventory accounting and order-level profit reports** · [English overview](#axaro-in-english)
+**Persian e-commerce platform with order tracking, inventory accounting and gross profit reports** · [English overview](#axaro-in-english)
 
-**[مشاهدهٔ فروشگاه | Visit axaro.ir](https://www.axaro.ir/)** · [تصاویر دسکتاپ و موبایل | Screenshots](#screenshots)
+**[دموی فارسی](https://meysamtofiq.github.io/MeysamTofiq/axaro-v2/) · [English demo](https://meysamtofiq.github.io/MeysamTofiq/axaro-v2/?lang=en)** · [کد ویترین | Sample code](preview/) · [فروشگاه اصلی | Visit axaro.ir](https://www.axaro.ir/)
 
-[![ویترین آکسارو و دسته‌بندی کالاها در دسکتاپ | Axaro storefront and product categories on desktop](screenshots/desktop-home.webp)](https://www.axaro.ir/)
+[![ویترین نمونهٔ آکسارو ۲ | Axaro v2 storefront preview](screenshots/v2-desktop-fa.webp)](https://meysamtofiq.github.io/MeysamTofiq/axaro-v2/)
 
 <div dir="rtl">
 
+## در نسخهٔ ۲ چه چیزی را می‌توانید امتحان کنید؟
+
+در [دموی ویترین](https://meysamtofiq.github.io/MeysamTofiq/axaro-v2/) حرکت کارت‌ها را متوقف کنید و یکی از شش کالای نمونه را انتخاب کنید. صفحه به مدل و دستهٔ همان محصول می‌رود. با تغییر زبان می‌توانید چیدمان فارسی و انگلیسی را مقایسه کنید. نسخهٔ موبایل هم با همان فایل‌ها اجرا می‌شود.
+
+برای اجرای آفلاین، پس از دریافت مخزن، فایل [preview/index.html](preview/index.html) را در مرورگر باز کنید. حرکت و چیدمان کارت‌ها از ماژول ویترین نسخهٔ ۲ گرفته شده‌اند. به‌جای بارگذاری از فروشگاه، نمونه از شش تصویر محلی و داده‌های ثابت استفاده می‌کند. هیچ سفارشی ثبت نمی‌شود.
+
+**محدودهٔ انتشار:** فقط کد نمایشی ویترین و دارایی‌های مورد نیاز آن عمومی هستند. کد مدیریت مالی، کنترل موجودی، بارگذاری کالا از اکسل، پنل مدیریت، اطلاعات فروشگاه و سرویس‌های سمت سرور در این مخزن قرار ندارند. توضیحات زیر مربوط به امکانات برنامهٔ کامل است.
+
+## مسیر خرید و بررسی رسید
+
+خریدار می‌تواند به‌صورت مهمان خرید کند یا با رمز یا کد یک‌بارمصرف وارد حساب شود. روی نقشه مقصد را مشخص می‌کند و پیش از پرداخت، روش‌های متناسب با آن نشانی را می‌بیند. در ارسال پس‌کرایه هزینه را به حامل می‌پردازد. در ارسال با هزینهٔ برآوردی مبلغ در جمع سفارش می‌آید. کمپین ارسال رایگان هم می‌تواند متناسب با شهر یا مبلغ خرید اعمال شود.
+
+در روش کارت‌به‌کارت، مشتری تصویر رسید را می‌فرستد. رسید به‌صورت رمزگذاری‌شده نگهداری می‌شود و مسئول مجاز فروشگاه واریز را با حساب بانکی تطبیق می‌دهد. ثبت تصویر به‌تنهایی تأیید پرداخت محسوب نمی‌شود. فروشگاه می‌تواند مسیر جداگانهٔ زرین‌پال را با تأیید سمت سرور راه‌اندازی کند.
+
+برای پیگیری، سه شماره جدا ثبت می‌شوند: کد سفارش، مرجع بانکی و کد رهگیری مرسوله. در مرجوعی بخشی از سفارش، سهم تخفیف و مالیات اقلام بازگشتی در مبلغ پیشنهادی لحاظ می‌شود. فروشگاه وجه را برمی‌گرداند و نتیجه را ثبت می‌کند.
+
 **فروش امروز چقدر بود؟ از هر سفارش چقدر سود ماند؟ کدام کالا را باید دوباره بخریم؟**
 
-آکسارو را برای فروشگاه‌هایی ساختم که می‌خواهند جواب هر سه سؤال را همان‌جایی پیدا کنند که سفارش می‌گیرند. مشتری تجربه‌ای شبیه خرید از دیجی‌کالا دارد. از ویترین و صفحهٔ اختصاصی برندها به فیلترهای تخصصی می‌رسد، مشخصات کالا را می‌سنجد و سفارش را تا تحویل دنبال می‌کند. پشت همین ویترین، تیم فروش، انباردار و مدیر فروشگاه هر کدام با همان سفارش کار می‌کنند.
+آکسارو را برای فروشگاه‌هایی ساختم که می‌خواهند جواب هر سه سؤال را همان‌جایی پیدا کنند که سفارش می‌گیرند. مشتری از صفحهٔ برندها به فیلترهای تخصصی می‌رسد، مشخصات کالا را می‌سنجد و سفارش را تا تحویل دنبال می‌کند. پشت همین ویترین، تیم فروش، انباردار و مدیر فروشگاه هر کدام با همان سفارش کار می‌کنند.
 
 فرض کنید مشتری دو هدفون می‌خرد. مشتری کد رهگیری می‌خواهد، انباردار باید بداند چند هدفون روی قفسه مانده و مدیر می‌خواهد بداند با وجود تغییر قیمت خرید، این فروش چقدر سود داشته است. **آکسارو هر سه پاسخ را به همان سفارش پیوند می‌دهد.**
 
@@ -65,6 +81,13 @@
 
 ### Screenshots
 
+<p align="center">
+  <a href="screenshots/v2-mobile-fa.webp"><img width="26%" src="screenshots/v2-mobile-fa.webp" alt="دموی فارسی آکسارو ۲ روی موبایل"></a>
+  <a href="screenshots/v2-mobile-en.webp"><img width="26%" src="screenshots/v2-mobile-en.webp" alt="Axaro v2 mobile demo in English"></a>
+</p>
+
+<p dir="rtl">دو تصویر بالا مربوط به ویترین نمونهٔ نسخهٔ ۲ هستند. تصاویر زیر بخش‌های مختلف فروشگاه اصلی را نشان می‌دهند.</p>
+
 <p dir="rtl">تصاویر واقعی فروشگاه روی دسکتاپ و موبایل. برای مشاهدهٔ هر تصویر در اندازهٔ اصلی، روی آن بزنید. قیمت و تعداد موجودی در تصاویر پوشانده شده‌اند.</p>
 
 <p align="center">
@@ -91,19 +114,27 @@ Desktop and mobile views of the [live store](https://www.axaro.ir/). Select an i
 
 ## مدیریت تیم و اتصال به نرم‌افزارهای دیگر
 
-مدیرکل، مدیر فروشگاه و انباردار هر کدام به بخش‌های متناسب با وظیفهٔ خود دسترسی دارند. مدیرکل می‌تواند فعالیت‌های ثبت‌شده را مرور کند و از پایگاه داده نسخهٔ پشتیبان رمزگذاری‌شده بگیرد. رابط برنامه‌نویسی آکسارو امکان اتصال ابزارهای دیگر به کاتالوگ، سفارش‌ها، گردش انبار، مرجوعی‌ها و گزارش سود را فراهم می‌کند.
+برنامهٔ کامل چهار نقش برای کارکنان دارد. مدیرکل می‌تواند فعالیت‌های ثبت‌شده را مرور کند، گزارش اختیاری بازدید را ببیند و از پایگاه داده نسخهٔ پشتیبان رمزگذاری‌شده بگیرد. رابط برنامه‌نویسی با ۳۵ عملیات مستند، ابزارهای دیگر را به بخش‌هایی مانند کاتالوگ، سفارش‌ها و مرجوعی‌ها متصل می‌کند.
 
-خروجی فایل کالا برای بازارهای آنلاین آماده است. همگام‌سازی مستقیم با هر بازار، پرداخت واقعی، ارسال پیامک و دریافت نرخ لحظه‌ای حمل به فعال‌سازی سرویس مربوط وابسته‌اند.
+خروجی بازارها به شکل فایل CSV و XML است. همگام‌سازی خودکار سفارش‌های بازارها و دریافت نرخ لحظه‌ای از حامل در این نسخه پیاده‌سازی نشده‌اند. پرداخت آنلاین و ارسال پیامک به راه‌اندازی سرویس مربوط وابسته‌اند. آمار بازدید و ابزار تخفیف گروهی در نسخهٔ کامل موجودند؛ فعال بودن آن‌ها روی سایت اصلی تأیید نشده است.
 
-این صفحه معرفی عمومی آکسارو است. کد فروشگاه و داده‌های عملیاتی خصوصی‌اند.
+برنامهٔ کامل با PHP 8.3 توسعه یافته و برای راه‌اندازی مستقل، نصب‌کننده و کاتالوگ اختیاری ۶۴ کالایی دارد. این امکانات با دموی شش‌کالاییِ قابل اجرا در مرورگر تفاوت دارند.
 
 </div>
 
 ## Axaro in English
 
+[![English Axaro v2 demo on desktop](screenshots/v2-desktop-en.webp)](https://meysamtofiq.github.io/MeysamTofiq/axaro-v2/?lang=en)
+
+### Try the public storefront
+
+Open the [English demo](https://meysamtofiq.github.io/MeysamTofiq/axaro-v2/?lang=en), pause the rotating cards and select a product to jump to its model and category. Switch languages to compare Persian and English layouts. For an offline preview, open [preview/index.html](preview/index.html) after downloading the repository. No build or server is required.
+
+The public sample adapts the v2 carousel and responsive styling to six local products. It accepts no orders. **Financial management, inventory control, spreadsheet import, the admin panel, backend services and operational data remain private.** The following sections describe the complete application.
+
 I built Axaro so a retailer can answer three questions in the same place it takes orders. How much did we sell today? How much gross profit did each order earn? What should we reorder next?
 
-Shoppers get a Persian, right-to-left experience similar to Digikala, with brand pages, category-specific filters and order tracking. Behind the storefront, sales staff, warehouse staff and managers can follow the same order from payment through delivery, returns and profit reporting.
+Shoppers use a Persian, right-to-left storefront with brand pages, category-specific filters and order tracking. Behind the storefront, sales staff, warehouse staff and managers can follow the same order from payment through delivery, returns and profit reporting.
 
 ### What did this order actually earn?
 
@@ -129,10 +160,16 @@ Managers can review individual orders or export sales, gross profit and stock mo
 
 ### Checkout, fulfillment and operations
 
-Shoppers can save addresses, pin their destination on a map and see eligible shipping methods and charges before payment. Staff can verify transaction details, print invoices and record tracking numbers. Customers can follow delivery and request returns for selected items. Once SMS is enabled, the store can send payment confirmations, processing updates and a single reminder for orders still unpaid after three hours.
+Guests can check out without an account. Returning customers can sign in with a password or a one-time code, use a saved address or pin their destination on a map. At checkout, the store distinguishes shipping collected with the order, freight paid directly to the carrier on delivery and free shipping.
 
-Separate roles give sales staff, warehouse staff and administrators access to the tools they need. Axaro also supports activity logs, encrypted database backups and an API for catalog, order, inventory, return and profit data.
+For a bank transfer, the customer submits a receipt image. Axaro stores it encrypted. Authorized staff confirm the deposit against the bank account before marking the order paid. The store can also configure a separate Zarinpal checkout with server-side payment verification.
 
-CSV and XML feeds are available for marketplace listings. Direct marketplace synchronization, live payments, SMS delivery and real-time carrier quotes depend on the relevant provider setup.
+Staff print invoices and track the order code, bank reference and shipment number separately. Customers can request returns for selected items. The refund estimate accounts for item quantities, discounts and taxes. The retailer sends the refund and records it in Axaro. Configured SMS notifications cover payment, processing and reminders for unpaid orders.
 
-The [screenshots](#screenshots) show the public storefront. The accounting example and image-matching illustration use fictional data. Application source and store records are private.
+### Operations and integrations
+
+The full PHP 8.3 application includes an installer and an optional 64-product sample catalog. It supports four staff roles, activity logs, encrypted backups and 35 documented API operations for catalog, customer and management workflows. Visitor reports and group discount tools are in the v2 package; their availability on the live store has not been verified.
+
+CSV and XML feeds support file-based marketplace listings. Automated marketplace order synchronization and live carrier quotes are outside this release. Live gateway payments and SMS delivery depend on provider configuration.
+
+The [screenshots](#screenshots) distinguish the bilingual v2 preview from the Persian store. The accounting example and photo-matching illustration use fictional data. [Vazirmatn](preview/assets/OFL.txt) is distributed under the SIL Open Font License. Product names and trademarks belong to their respective owners.

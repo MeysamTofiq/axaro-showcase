@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>آکسارو ۲ | Axaro v2 · Storefront preview</title>
+  <meta name="description" content="Explore the bilingual product showcase from Axaro v2. Six sample accessories, category navigation and a pausable product carousel.">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="preview.css">
+  <script src="preview.js" defer></script>
+  <script src="hero.js" defer></script>
+</head>
+<body>
+  <header>
+    <b dir="ltr">Axaro <span>v2</span></b>
+    <span data-en="Storefront preview">پیش‌نمایش ویترین</span>
+    <button type="button" id="language" data-en="فارسی">English</button>
+  </header>
+  <main>
+    <div data-home-hero>
+      <section class="neon-hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="hero-kicker"><span></span><span data-en="Digital essentials, close at hand">دنیای دیجیتال، نزدیک‌تر از همیشه</span></span>
+          <h1 id="hero-title"><span data-en="Your next">انتخاب تو،</span><br> <em data-en="upgrade.">یک قدم جلوتر.</em></h1>
+          <p data-en="From clearer calls to faster charging, find the small accessories you use every day.">از صدای بهتر تا شارژ سریع‌تر؛ همراه‌های کوچک دنیای بزرگ تو را اینجا پیدا کن.</p>
+          <div class="hero-links">
+            <a class="hero-cta" href="#products" data-en="Explore accessories">مشاهدهٔ کالاها</a>
+            <a class="hero-secondary" href="#collections" data-en="Categories ↓">دسته‌بندی‌ها ↓</a>
+          </div>
+        </div>
+        <div class="orbit-scene" data-orbit-scene>
+          <img class="hero-man" src="assets/hero-man.webp" width="1200" height="1200" alt="">
+          <div class="scene-glow" aria-hidden="true"></div>
+          <span class="scene-label" aria-hidden="true">AXARO <span>/ V2</span></span>
+          <button type="button" class="orbit-toggle" data-orbit-toggle aria-pressed="false">توقف حرکت</button>
+        </div>
+      </section>
+      <nav id="collections" class="category-rail" aria-label="دسته‌بندی‌ها">
+        <a class="category-view-all" href="#products"><span aria-hidden="true">▦</span><strong data-en="All products">همهٔ کالاها</strong></a>
+      </nav>
+      <section id="products" tabindex="-1">
+        <h2 data-en="Sample products">کالاهای نمونه</h2>
+        <p data-en="Select a product in the banner to jump to its model and category. This preview uses six sample items.">با انتخاب هر کارت در بنر، مدل و دستهٔ همان کالا را اینجا می‌بینید. این پیش‌نمایش از شش کالای نمونه استفاده می‌کند.</p>
+        <div class="products"></div>
+      </section>
+    </div>
+    <noscript>برای مشاهدهٔ کارت‌های تعاملی، جاوااسکریپت را فعال کنید. Enable JavaScript to explore the products.</noscript>
+  </main>
+  <footer>
+    <a href="https://meysamtofiq.github.io/MeysamTofiq/projects/axaro-showcase.html" data-en="About Axaro v2">معرفی آکسارو ۲</a>
+    <a href="https://github.com/MeysamTofiq/axaro-showcase/tree/main/preview" data-en="View sample code">کد نمونه</a>
+    <a href="#hero-title" data-en="Back to top ↑">بازگشت به بالا ↑</a>
+  </footer>
+</body>
+</html>
